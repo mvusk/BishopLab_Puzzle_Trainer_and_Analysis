@@ -23,7 +23,9 @@ jobs:
           distribution: 'temurin'
 
       - name: Install Android SDK 34
-        uses: android-actions/setup-android@v3
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-34" "build-tools;34.0.0"
 
       - name: Download Stockfish 19 (Android ARM64)
         run: |
