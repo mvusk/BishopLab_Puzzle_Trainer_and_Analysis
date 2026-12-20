@@ -7,10 +7,8 @@ A free, completely offline Android chess app featuring rated puzzles, Puzzle Rus
 **[Download Latest APK](https://github.com/mvusk/BishopLab_Puzzle_Trainer_and_Analysis/releases/latest)**  
 *(Android 7.0+, ARM64)*
 ## Screenshots
-[puzzles.png]
-
-[analysis.png]
-
+<img src="puzzles.png" width="320">
+<img src="analysis.png" width="320">
 ## Features
 
 - **Offline Puzzle Trainer** — Import millions of puzzles from an open puzzle CSV database and train completely offline
